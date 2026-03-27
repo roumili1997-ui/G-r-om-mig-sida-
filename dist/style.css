@@ -7,8 +7,8 @@ body {
 }
 
 .trust-bar {
-  background: rgba(55, 170, 199, 0.8470588235);
-  color: #084059;
+  background: rgba(64, 181, 210, 0.5411764706);
+  color: #062533;
   display: flex;
   justify-content: space-between;
   gap: 9px;
@@ -53,7 +53,7 @@ body {
 
 header {
   background-color: rgba(93, 238, 254, 0.9215686275);
-  color: rgb(15, 61, 55);
+  color: rgb(52, 61, 15);
   padding: 20px;
   border-radius: 25px;
   margin-bottom: 10px;
@@ -62,7 +62,7 @@ header .logo {
   font-size: 24px;
   font-weight: bold;
   margin-bottom: 10px;
-  color: deeppink;
+  color: #480f50;
 }
 header .nav {
   display: flex;
@@ -78,7 +78,7 @@ header .nav a {
 }
 
 h1 {
-  color: rgb(17, 186, 9);
+  color: #921ea4;
   font-style: helvetica;
   text-align: center;
   margin-top: 20px;
@@ -120,7 +120,7 @@ input ::placeholder {
   line-height: 1.6;
   text-align: center;
   border-radius: 15px;
-  margin: 0%;
+  margin: 0;
 }
 .footer p {
   margin-bottom: 10px;
@@ -133,7 +133,7 @@ input ::placeholder {
   flex-wrap: wrap;
   margin: 10px 10px 20px;
   position: inherit;
-  border: 25px solid white;
+  border: 25px solid #ffffff;
 }
 
 .card {

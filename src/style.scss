@@ -7,8 +7,8 @@ body { //hela kroppen av koden
 }
 
 .trust-bar {
-  background: #37aac7d8;
-  color: #084059;
+  background: #40b5d28a;
+  color: #062533;
   display: flex;
   justify-content: space-between;
   gap: 9px;
@@ -62,19 +62,19 @@ body { //hela kroppen av koden
 
 header { // fältet med text och sök
   background-color: #5deefeeb;
-  color: rgb(15, 61, 55);
+  color: rgb(52, 61, 15);
   padding: 20px;
   border-radius: 25px;
   margin-bottom: 10px;
 
-  .logo {
+  .logo {// loggan
     font-size: 24px;
     font-weight: bold;
     margin-bottom: 10px;
-    color: deeppink;
+    color: #480f50;
   }
 
-  .nav {
+  .nav { // navigationsfältet
     display: flex;
     gap: 20px;
     text-align: center;
@@ -89,8 +89,8 @@ header { // fältet med text och sök
 }
 }
 
-h1 {
-    color: rgb(17, 186, 9);
+h1 { //Välkommen text
+    color: #921ea4;
     font-style: helvetica;
     text-align: center;
     margin-top: 20px;
@@ -132,7 +132,7 @@ input{
   line-height: 1.6;
   text-align: center;
   border-radius: 15px;
-  margin: 0%;
+  margin: 0;
 
   p {
     margin-bottom: 10px;
@@ -146,7 +146,7 @@ input{
   flex-wrap: wrap; // så de bryts snyggt på små skärmar
   margin: 10px 10px 20px;
   position: inherit;
-  border: 25px solid #ffff;
+  border: 25px solid #ffffff;
 }
 
 .card {
