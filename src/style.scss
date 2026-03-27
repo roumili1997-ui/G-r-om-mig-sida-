@@ -7,15 +7,16 @@ body { //hela kroppen av koden
 }
 
 .trust-bar {
-  background: #f29c12;
-  color: #010101;
+  background: #37aac7d8;
+  color: #084059;
   display: flex;
   justify-content: space-between;
   gap: 9px;
   padding: 9px 20px;
-  font-size: 13px;
-  font-style: helvetica;
+  font-size: 4;
+  font-style: playfair display;
   border-radius: 40px;
+  margin-bottom: 10px;
 
 }
 
@@ -23,23 +24,16 @@ body { //hela kroppen av koden
     display: flex;
     gap: 20px;
     text-align: left;
-    background-color: #78228e;
+    
 
     .trust-item {
       align-items: center;
       gap: 6px;
       opacity: 0.8;
-      background-color: beige;
+      
 
       &:hover {
         opacity: 1;
-      }
-
-      // separator
-      &::after {
-        content: "|";
-        margin-left: 30px;
-        opacity: 0.3;
       }
 
       &:last-child::after {
@@ -50,7 +44,7 @@ body { //hela kroppen av koden
 
   .trust-right {
     gap: 20px;
-    background-color: none;
+    background-color: transparent;
 
     a {
       color: #030202;
@@ -62,23 +56,39 @@ body { //hela kroppen av koden
       &:hover {
         opacity: 1;
       }
-
- 
     }
   }
+
+
 header { // fältet med text och sök
   background-color: #5deefeeb;
   color: rgb(15, 61, 55);
   padding: 20px;
   border-radius: 25px;
+  margin-bottom: 10px;
 
   .logo {
     font-size: 24px;
     font-weight: bold;
     margin-bottom: 10px;
     color: deeppink;
+  }
+
+  .nav {
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    justify-content: center;
+
+    a {
+      color: #030202;
+      font-size: 16px;
+      background-color: none;
+      text-align: center;
+    }   
 }
 }
+
 h1 {
     color: rgb(17, 186, 9);
     font-style: helvetica;
@@ -87,20 +97,13 @@ h1 {
 }
 
 p {
-    font-size: 18px;
+    font-size: 12px;
     line-height: 1.5;
     color: #0a0909;
 }
 
-.carousel-images img {
-  width: 200px;
-  height: auto;
-  display: inline-block;
-
-}
-
 button {
-  background-color: #4cd4e0;
+  background-color: #63146f;
   color: #fff;
   border: none;
   padding: 10px 20px;
@@ -111,12 +114,64 @@ button {
 
 input{
     padding: 10px;
-    background-color: #50350a;
+    background-color: #cbf8f8;
     font-size: 16px;
-    border: 1px solid #b32525;
+    border: 1px solid #ffffff;
     border-radius: 40px;
 
     ::placeholder {
         color: #f7f6f8;
     }
+}
+.footer { // fältet längst ner
+  background: #4cd4e047;
+  color: #fff;
+  padding: 1.5px;
+  font-size: 14px;
+  font-family: playfair display;
+  line-height: 1.6;
+  text-align: center;
+  border-radius: 15px;
+  margin: 0%;
+
+  p {
+    margin-bottom: 10px;
+  }
+}
+
+.categories { //Alternativ för produkter
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+  flex-wrap: wrap; // så de bryts snyggt på små skärmar
+  margin: 10px 10px 20px;
+  position: inherit;
+  border: 25px solid #ffff;
+}
+
+.card {
+  text-align: center;
+  width: 120px;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin: 0 auto 10px;
+  display: block;
+  border-radius: 50%;
+}
+
+.card span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.agg{
+   margin-bottom: 24px;
+    font-size: medium;
+    text-align: center;
+    font-family: playfair display;
 }
